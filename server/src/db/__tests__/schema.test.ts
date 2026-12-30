@@ -5,7 +5,7 @@ import { runMigrations } from '../migrate.js';
 
 const TEST_URL = process.env.TEST_DATABASE_URL;
 
-// Constraint tests need a real Postgres. Locally: TEST_DATABASE_URL → workbench pg / battleapp_dev.
+// Constraint tests need a real Postgres. Locally: TEST_DATABASE_URL → app-postgres / battleapp_dev.
 // CI: a postgres:16 service provides it. Absent → skip (keeps the suite green with no DB).
 const suite = TEST_URL ? describe : describe.skip;
 
